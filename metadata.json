@@ -1,0 +1,8 @@
+{
+  "name": "Jamilu Tukur Portfolio",
+  "description": "Portfolio of Jamilu Tukur, a Prompt Engineer & AI Software Developer and designer of high-performance AI solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
